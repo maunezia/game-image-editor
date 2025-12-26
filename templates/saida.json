@@ -1,0 +1,33 @@
+{
+    "drawing_order": [
+        "name",
+        "logo",
+        "cover"
+    ],
+    "assets": {
+        "screenshot": {
+            "path": "/media/marcio/HD500GB/PS3/game/EDITAVEIS/consoles/Nintendo - Super Nintendo Entertainment System.png",
+            "x_percent": 0,
+            "y_percent": 0,
+            "size_w_comp": 1920
+        },
+        "cover": {
+            "path": "/media/marcio/HD500GB/PS3/game/EDITAVEIS/MauNezia Dynamic Wallpapers/Templates/_Template_core.png",
+            "x_percent": 0,
+            "y_percent": 0,
+            "size_w_comp": 1920
+        },
+        "name": {
+            "path": "/home/marcio/Downloads/db9d3e92-d901-4c14-a291-62c250909cf3.png",
+            "x_percent": 58.33333333333333,
+            "y_percent": 0.3952569169960475,
+            "size_w_comp": 800
+        },
+        "logo": {
+            "path": "/home/marcio/Downloads/Logo.png",
+            "x_percent": 0.6666666666666692,
+            "y_percent": 58.59683794466399,
+            "size_w_comp": 255.26316421074176
+        }
+    }
+}
